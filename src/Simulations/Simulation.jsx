@@ -1,5 +1,5 @@
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ReferenceLine, ResponsiveContainer } from "recharts";
-import { generateFrequencyData } from "./frequencyData";
+import { generateFrequencyData } from "./FrequencyData";
 
 function Simulation({ checked, penetration, spike, inertia, droop }) {
   const data = generateFrequencyData(inertia, droop, spike, penetration, checked)

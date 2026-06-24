@@ -1,4 +1,4 @@
-import { generateFrequencyData } from "./frequencyData";
+import { generateFrequencyData } from "./FrequencyData";
 
 function getMetrics(data) {
   const f0 = 50

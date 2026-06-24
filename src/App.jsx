@@ -35,7 +35,7 @@ function Layout() {
                 <div className="border p-2 ring">
                     <div className="flex justify-between items-center">
                         <div className="flex gap-2 items-center">
-                            <img src="public\WhatsApp Image 2026-06-18 at 15.11.29.jpeg" className="rounded-tl-2xl rounded-br-2xl w-15 h-10" alt="logo" />
+                            <img src="/logo.jpeg" className="rounded-tl-2xl rounded-br-2xl w-15 h-10" alt="logo" />
                             <h1 className="text-xl font-bold text-lime-400">Tee-Jey Labs</h1>
                         </div>
 
